@@ -5,7 +5,7 @@ import string
 import re
 from datetime import datetime
 
-TOKEN = "PUT_YOUR_TOKEN_HERE"
+TOKEN = "8808428509:AAFfY4kU_ME-QOxcVDmwMZz7Oph6lJcok1A"
 OWNER_ID = 8531333295
 
 bot = telebot.TeleBot(TOKEN)
